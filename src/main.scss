@@ -1,0 +1,15 @@
+@use "./base";
+@use "./components";
+@use "./pages";
+
+body {
+	background-color: #efed40;
+	display: grid;
+	place-items: center;
+	height: 100vh;
+}
+
+h1 {
+	font-size: 45px;
+	font-family: "Poppins", sans-serif;
+}
